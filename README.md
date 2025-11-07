@@ -1,5 +1,8 @@
 # End-to-End Business Analytics Dashboard
 
+![Dashboard Preview](dashboard_preview_1.png)
+
+
 ## Overview  
 This project presents a **comprehensive Business Analytics Dashboard** designed to deliver **end-to-end insights** across three core business domains: **Finance, Logistics, and Human Resources**.  
 The dashboard empowers management with **real-time, data-driven decision-making** by unifying data from multiple departments into one interactive and insightful view.
